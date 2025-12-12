@@ -2,34 +2,117 @@
 
 Repository: https://github.com/Saket207/TrustLedger
 
-TrustLedger is a robust Decentralized Application (DApp) designed to combat academic and professional credential fraud by leveraging the security and immutability of the Ethereum blockchain.
+TrustLedger is an advanced Decentralized Application (DApp) designed to eliminate academic and professional credential fraud using the Ethereum blockchain.
+It ensures instant, tamper-proof verification of digital certificates, allowing institutions and recruiters to confirm authenticity with complete trust.
 
-The platform's core principle is to provide instant, tamper-proof verification of digital documents, ensuring that credentials shared by holders are 100% authentic.
-
-
-
-🧠 Future Feature: Behavioral Anomaly Detection (ML)
-
-The project is structured for immediate scalability and includes the architecture for a critical second security layer:
-
-Problem Solved: If a hacker steals the Issuer's private key, the current blockchain system would register all fraudulent certificates as "authentic."
-
-ML Solution: An external Anomaly Detection Model will monitor the Issuer's transaction behavior (e.g., issuance rate, time of day, batch size). If an abnormal pattern (like 5,000 certificates issued in one hour) is detected, the verification will display a "Compromise Alert" alongside the successful hash check, adding an essential layer of behavioral trust.
+🎬 Project Demo Video
 
 
-⚙️ Setup and Deployment
-
-This DApp is fully configured to run on the Sepolia Test Network.
-
-Dependencies: Ensure you have MetaMask installed and configured for the Sepolia Test Network with a small balance of Sepolia ETH.
-
-Clone the Repository:
-
-git clone [https://github.com/Saket207/TrustLedger.git](https://github.com/Saket207/TrustLedger.git)
 
 
-Run Locally: Navigate to the project directory and use the VS Code Live Server extension to serve the index.html file.
 
-Connect: Click "Connect Wallet" to initialize the DApp.
 
-The deployed Smart Contract address is hardcoded for convenience: 0xc8F7e5788A3fcD6dE448f3D1c930152c9e08a1d8.
+https://github.com/user-attachments/assets/2e0ad7e2-b3a0-41a6-9428-783ef434a8d3
+
+
+🚀 Key Features
+✔ Decentralized Certificate Issuance
+
+All certificates are issued and stored on the Ethereum blockchain, ensuring:
+
+Immutability
+
+Transparency
+
+Permanent verification
+
+✔ Instant Certificate Verification
+
+Anyone can verify:
+
+Certificate hash
+
+Issuer wallet address
+
+Timestamp
+
+Authenticity status
+
+✔ Secure Issuer Control
+
+Only authorized institutional wallets can issue certificates, preventing misuse.
+
+🧠 Future Upgrade: ML-Powered Anomaly Detection
+
+Even with blockchain, if an attacker steals an Issuer’s private key, malicious certificates can appear valid.
+To solve this, TrustLedger includes an upcoming Machine Learning security layer.
+
+🎯 The Problem
+
+Blockchain cannot detect unusual or suspicious issuance behavior.
+
+🤖 ML Solution
+
+A behavioral anomaly detection model will monitor:
+
+Issuance frequency
+
+Time-of-day patterns
+
+Batch sizes
+
+Historical behavior
+
+If an abnormal pattern is detected, the system will display:
+
+⚠️ Compromise Alert: Suspicious Issuance Activity Detected
+
+This adds a new layer of behavioral trust on top of blockchain security.
+
+⚙️ Setup & Deployment (Sepolia Test Network)
+🧰 Requirements
+
+MetaMask browser extension
+
+MetaMask configured to Sepolia Test Network
+
+Small amount of Sepolia ETH
+
+📥 Clone the Repository
+git clone https://github.com/Saket207/TrustLedger.git
+cd TrustLedger
+
+
+(Add additional setup steps here if required — build commands, contract address, ABI, etc.)
+
+🛠️ Tech Stack
+
+Solidity (Smart Contracts)
+
+Ethereum / Sepolia Test Network
+
+Hardhat (Deployment & Testing)
+
+React.js (Frontend)
+
+MetaMask Integration
+
+Ethers.js / Web3.js
+
+📌 Features Planned
+
+ML-based Issuer behavior monitoring
+
+Issuer dashboard analytics
+
+Auto-flagging of suspicious certificate batches
+
+Multi-institution integration
+
+
+
+🙌 Contributing
+
+Contributions, ideas, and feature requests are welcome!
+Feel free to open an Issue or submit a Pull Request.
+deployed address is  
