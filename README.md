@@ -1,118 +1,53 @@
-🛡️ TrustLedger: Intelligent Decentralized Certificate Verification
+<div align="center">
 
-Repository: https://github.com/Saket207/TrustLedger
+<img src="Logo.png" alt="TrustLedger logo" width="140">
 
-TrustLedger is an advanced Decentralized Application (DApp) designed to eliminate academic and professional credential fraud using the Ethereum blockchain.
-It ensures instant, tamper-proof verification of digital certificates, allowing institutions and recruiters to confirm authenticity with complete trust.
+# TrustLedger
 
-🎬 Project Demo Video
+**Checks whether a certificate is real by its SHA-256 fingerprint on the Ethereum Sepolia test network.**
 
+</div>
 
-
-
-
+## 🎬 Demo
 
 https://github.com/user-attachments/assets/2e0ad7e2-b3a0-41a6-9428-783ef434a8d3
 
+## 🧠 How it works
 
-🚀 Key Features
-✔ Decentralized Certificate Issuance
+1. **Issue.** The issuer picks a certificate file. The browser works out its SHA-256 hash and saves only that hash in a smart contract. The file itself never leaves the computer.
+2. **Verify.** Anyone can pick a certificate file. The app hashes it and asks the contract who issued it. If one letter in the file was changed, the hash is different and the check fails.
 
-All certificates are issued and stored on the Ethereum blockchain, ensuring:
+Only the issuer's wallet can add certificates, so nobody else can add a fake one.
 
-Immutability
+## ✨ Features
 
-Transparency
+- Issue a certificate from MetaMask, with a QR code and an Etherscan link afterwards
+- Verify any certificate file in a few seconds
+- Shows which wallet issued it
+- Runs in the browser with no server
 
-Permanent verification
+## 🛠️ Built with
 
-✔ Instant Certificate Verification
+Solidity, Ethers.js, MetaMask, HTML, CSS and JavaScript
 
-Anyone can verify:
+**Contract on Sepolia:** [`0xc8F7e5788A3fcD6dE448f3D1c930152c9e08a1d8`](https://sepolia.etherscan.io/address/0xc8F7e5788A3fcD6dE448f3D1c930152c9e08a1d8)
 
-Certificate hash
+## 🚀 Run it
 
-Issuer wallet address
+You need [MetaMask](https://metamask.io), set to the Sepolia test network.
 
-Timestamp
-
-Authenticity status
-
-✔ Secure Issuer Control
-
-Only authorized institutional wallets can issue certificates, preventing misuse.
-
-🧠 Future Upgrade: ML-Powered Anomaly Detection
-
-Even with blockchain, if an attacker steals an Issuer’s private key, malicious certificates can appear valid.
-To solve this, TrustLedger includes an upcoming Machine Learning security layer.
-
-🎯 The Problem
-
-Blockchain cannot detect unusual or suspicious issuance behavior.
-
-🤖 ML Solution
-
-A behavioral anomaly detection model will monitor:
-
-Issuance frequency
-
-Time-of-day patterns
-
-Batch sizes
-
-Historical behavior
-
-If an abnormal pattern is detected, the system will display:
-
-⚠️ Compromise Alert: Suspicious Issuance Activity Detected
-
-This adds a new layer of behavioral trust on top of blockchain security.
-
-⚙️ Setup & Deployment (Sepolia Test Network)
-🧰 Requirements
-
-MetaMask browser extension
-
-MetaMask configured to Sepolia Test Network
-
-Small amount of Sepolia ETH
-
-📥 Clone the Repository
+```bash
 git clone https://github.com/Saket207/TrustLedger.git
 cd TrustLedger
+python -m http.server 8000
+```
 
+Open **http://localhost:8000** and connect your wallet. Verifying is free. Only the wallet that deployed the contract can issue certificates, and it needs a little Sepolia ETH.
 
-(Add additional setup steps here if required — build commands, contract address, ABI, etc.)
+## 🔮 Ideas for later
 
-🛠️ Tech Stack
+If someone steals the issuer's key, fake certificates would look real. The next idea is a model that watches how certificates are issued (how many, how often, at what time) and warns when something looks wrong. More than one issuer is also planned.
 
-Solidity (Smart Contracts)
+## 👤 Author
 
-Ethereum / Sepolia Test Network
-
-Hardhat (Deployment & Testing)
-
-React.js (Frontend)
-
-MetaMask Integration
-
-Ethers.js / Web3.js
-
-📌 Features Planned
-
-ML-based Issuer behavior monitoring
-
-Issuer dashboard analytics
-
-Auto-flagging of suspicious certificate batches
-
-Multi-institution integration
-
-
-
-🙌 Contributing
-
-Contributions, ideas, and feature requests are welcome!
-Feel free to open an Issue or submit a Pull Request.
-deployed address is  
+**Saket Kumar** · [Portfolio](https://madebysaket.xyz) · [LinkedIn](https://www.linkedin.com/in/saketkumar207/)
